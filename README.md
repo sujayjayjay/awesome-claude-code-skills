@@ -89,6 +89,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 - [Claude Scientific Skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance, writing. Remarkably thorough.
 - [Claude Mountaineering Skills](https://github.com/dreamiurg/claude-mountaineering-skills) - Automates mountain route research — aggregates from 10+ sources with weather, avalanche, and trip reports.
 - [Equity Research Plugin](https://github.com/quant-sentiment-ai/claude-equity-research) - Institutional-grade equity research directly from Claude Code. *388+ stars*
+- [10000 Mentors Research Workflow](https://github.com/wd041216-bit/10000-mentors-research-workflow) - Codex-native research loop with a Claude Code compatibility skill, source-gated mentor council, submission-advisor reflection, and GitHub delivery.
 
 ### DevOps & Infrastructure
 
