@@ -101,6 +101,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 
 - [Book Factory](https://github.com/robertguss/claude-skills) - Pipeline replicating traditional publishing infrastructure for nonfiction book creation.
 - [Web Assets Generator](https://github.com/alonw0/web-asset-generator) - Generate favicons, PWA icons, social media meta images. Handles resizing, text-to-image, HTML meta tags.
+- [SocialClaw](https://github.com/ndesv21/socialclaw) - Social media scheduling and publishing for AI agents — post to X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest through one workspace API key with campaign scheduling, media upload, and analytics.
 
 ### Domain-Specific
 
