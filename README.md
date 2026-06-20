@@ -132,6 +132,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 
 - [Claude HUD](https://github.com/jarrodwatts/claude-hud) - Shows context usage, active tools, running agents, and cost tracking in real-time. *12.8K+ stars*
 - [Claude Dashboard](https://github.com/uppinote20/claude-dashboard) - Comprehensive status line with context usage, API rate limits, and cost tracking.
+- [ax](https://github.com/Necmttn/ax) - Local-first CLI, dashboard, and graph for AI coding-agent sessions, tool calls, skills, and spend across Claude Code, Codex, Cursor, OpenCode, and Pi.
 - [Claude ESP](https://github.com/phiat/claude-esp) - Go-based TUI streaming Claude Code's hidden output (thinking, tool calls, subagents) to a separate terminal.
 - [Claude Notifications](https://github.com/777genius/claude-notifications-go) - Cross-platform smart notifications — 6 types, click-to-focus, 1-line install. *379+ stars*
 
