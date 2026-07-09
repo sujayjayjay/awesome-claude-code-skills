@@ -111,6 +111,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 - [E-commerce Skills](https://github.com/nexscope-ai/eCommerce-Skills) - Product research, marketing automation, supply chain optimization.
 - [Nano Banana 2](https://github.com/kingbootoshi/nano-banana-2-skill) - AI image generation CLI powered by Gemini 3 Pro with green screen, reference images, style transfer. *252+ stars*
 
+- [linkedin-skills](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) - Fetch LinkedIn profiles, search people and companies, send messages, manage connections, create posts, react, comment, and run custom LinkedIn workflows from Claude Code, Codex, Cursor, and Windsurf.
 ## Plugins
 
 ### Context & Memory
