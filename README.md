@@ -111,6 +111,10 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 - [E-commerce Skills](https://github.com/nexscope-ai/eCommerce-Skills) - Product research, marketing automation, supply chain optimization.
 - [Nano Banana 2](https://github.com/kingbootoshi/nano-banana-2-skill) - AI image generation CLI powered by Gemini 3 Pro with green screen, reference images, style transfer. *252+ stars*
 
+| Tool | Stars | Description |
+| --- | --- | --- |
+| [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) | MIT-licensed, local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, generate, and assemble videos from editable `plan.json` timelines. |
+
 ## Plugins
 
 ### Context & Memory
