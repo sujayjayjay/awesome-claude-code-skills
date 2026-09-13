@@ -60,6 +60,7 @@ A curated list of the best skills, plugins, hooks, slash commands, and agent orc
 
 ## What Are Claude Code Skills?
 
+- [mblode/agent-skills](https://github.com/mblode/agent-skills) - Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases.
 Claude Code Skills are model-controlled configurations (files, scripts, resources) that enable Claude Code to perform specialized tasks. Skills let you teach Claude Code how to handle specific workflows — from security auditing to DevOps to scientific research — in a repeatable, standardized way.
 
 ## Skills
