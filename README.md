@@ -140,6 +140,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 - [IDEA Claude Code GUI](https://github.com/zhukunpenglinyutong/idea-claude-code-gui) - JetBrains IDEA plugin for Claude Code GUI integration. *2.1K+ stars*
 - [CC Switch](https://github.com/farion1231/cc-switch) - Cross-platform desktop tool for Claude Code, Codex, OpenCode, OpenClaw & Gemini CLI.
 - [OpenCode Claude Auth](https://github.com/griffinmartin/opencode-claude-auth) - Use your existing Claude Code credentials in OpenCode — no separate login. *458+ stars*
+- [Superagent](https://github.com/pungme/superagent-desktop) - Native macOS desktop app giving Claude Code a real browser, an iOS Simulator, and a phone companion app for remote monitoring.
 
 ### Utility
 
