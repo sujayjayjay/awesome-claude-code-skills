@@ -152,6 +152,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 
 - [Claude Code Infrastructure Showcase](https://github.com/diet103/claude-code-infrastructure-showcase) - Innovative approach using hooks for intelligent skill activation based on context.
 - [Parry](https://github.com/vaporif/parry) - Prompt injection scanner — detects attacks, secrets, and data exfiltration in tool inputs/outputs.
+- [Work Address Claude Code hooks](https://github.com/work-address/dashboard/blob/agent-tracker-v0.2.1/packages/agent-tracker/SERVER-RUNTIMES.md#claude-code-and-codex) - Records elapsed time and outcomes from headless Claude Code turns against a project so client reports can show agent runtime separately from contributor hours.
 
 ## Slash Commands
 
