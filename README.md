@@ -109,6 +109,7 @@ Claude Code Skills are model-controlled configurations (files, scripts, resource
 - [Notion Plugin](https://github.com/makenotion/claude-code-notion-plugin) - Connect Claude Code to Notion. Official from Notion. *274+ stars*
 - [read-only-postgres](https://github.com/jawwadfirdousi/agent-skills) - Read-only PostgreSQL query skill with strict validation, timeouts, and row limits.
 - [E-commerce Skills](https://github.com/nexscope-ai/eCommerce-Skills) - Product research, marketing automation, supply chain optimization.
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code toolkit for SEO audits, structured data and evidence-labelled AI visibility estimates.
 - [Nano Banana 2](https://github.com/kingbootoshi/nano-banana-2-skill) - AI image generation CLI powered by Gemini 3 Pro with green screen, reference images, style transfer. *252+ stars*
 
 ## Plugins
